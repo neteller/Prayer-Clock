@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/prayer_widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp"
+    android:background="#686B7A"
+    android:clickable="true"
+    android:focusable="true">
+
+    <TextView
+        android:id="@+id/prayer_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Tue, Dec 1, 2026"
+        android:textColor="#F4F3F8"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:paddingBottom="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <LinearLayout style="@style/PrayerWidgetColumn">
+            <TextView style="@style/PrayerWidgetName" android:text="Fajr" />
+            <TextView android:id="@+id/prayer_fajr" style="@style/PrayerWidgetTime" android:text="06:08" />
+        </LinearLayout>
+        <LinearLayout style="@style/PrayerWidgetColumn">
+            <TextView style="@style/PrayerWidgetName" android:text="Dhuhr" />
+            <TextView android:id="@+id/prayer_dhuhr" style="@style/PrayerWidgetTime" android:text="12:34" />
+        </LinearLayout>
+        <LinearLayout style="@style/PrayerWidgetColumn">
+            <TextView style="@style/PrayerWidgetName" android:text="Asr" />
+            <TextView android:id="@+id/prayer_asr" style="@style/PrayerWidgetTime" android:text="15:11" />
+        </LinearLayout>
+        <LinearLayout style="@style/PrayerWidgetColumn">
+            <TextView style="@style/PrayerWidgetName" android:text="Maghrib" />
+            <TextView android:id="@+id/prayer_maghrib" style="@style/PrayerWidgetTime" android:text="17:32" />
+        </LinearLayout>
+        <LinearLayout style="@style/PrayerWidgetColumn">
+            <TextView style="@style/PrayerWidgetName" android:text="Isha" />
+            <TextView android:id="@+id/prayer_isha" style="@style/PrayerWidgetTime" android:text="18:56" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
